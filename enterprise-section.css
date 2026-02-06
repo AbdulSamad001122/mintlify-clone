@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap');
+
+
+/* Enterprise Section Styles */
+.enterprise-section {
+    padding: 100px 20px;
+    background-color: #151616;
+    /* Slightly different dark shade based on image or keep consistent */
+    display: flex;
+    justify-content: center;
+}
+
+.enterprise-container {
+    max-width: 1000px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+/* Header Grid: Title Area + Button */
+.enterprise-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 40px;
+}
+
+.enterprise-header-content {
+    max-width: 600px;
+}
+
+.enterprise-tag {
+    font-size: 12px;
+    line-height: 18px;
+    font-weight: 500;
+    letter-spacing: 0.6px;
+    color: lab(79.9844 -59.6292 22.5096);
+    /* Green color */
+    text-transform: uppercase;
+    margin-bottom: 24px;
+    display: block;
+    font-family: "Geist Mono";
+}
+
+.enterprise-title {
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.1;
+    color: lab(100 0 0);
+    margin-bottom: 24px;
+    letter-spacing: -0.02em;
+}
+
+.enterprise-subtitle {
+    text-wrap: nowrap;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: lab(100 0 0 / 0.7);
+}
+
+.enterprise-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    padding: 2px 20px 2px 20px;
+    background-color: #ffffff;
+    color: lab(2.42579 -0.165291 -0.470081);
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 9999px;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+    white-space: nowrap;
+}
+
+.enterprise-cta:hover {
+    opacity: 0.9;
+}
+
+/* Features Grid */
+.enterprise-features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+}
+
+.ent-feature-item {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.ent-icon-wrapper {
+    margin-bottom: 8px;
+    color: #10b981;
+    /* Icon Theme Color */
+}
+
+/* Simple Icon styling - scaling SVG */
+.ent-icon-wrapper svg {
+    width: 32px;
+    height: 32px;
+}
+
+.ent-feature-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: lab(100 0 0);
+    line-height: 26px;
+}
+
+.ent-feature-desc {
+    font-size: 16px;
+    line-height: 1.6;
+    color: lab(100 0 0 / 0.7);
+    font-weight: 400;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .enterprise-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .enterprise-features {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .enterprise-title {
+        font-size: 36px;
+    }
+}
