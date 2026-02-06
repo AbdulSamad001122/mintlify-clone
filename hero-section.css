@@ -1,4 +1,3 @@
-/* Hero Section Styles */
 .hero-section {
     position: relative;
     width: 100%;
@@ -6,18 +5,12 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    /* justify-content: center; removed to allow flow with large image */
     padding: 100px 20px 80px;
-    /* Increased top padding for better visual balance */
-
-    /* Background configuration */
     background-image: url('Assets/hero-section/bg-dark.svg');
     background-size: cover;
     background-position: center bottom;
-    /* Align bottom to show more bottom part and hide top */
     background-repeat: no-repeat;
     overflow: hidden;
-    /* Prevent horizontal scroll if image is huge */
 }
 
 .hero-section::after {
@@ -27,10 +20,8 @@
     left: 0;
     width: 100%;
     height: 150px;
-    /* Adjust height for the spread of the shadow */
     background: linear-gradient(to bottom, transparent, #08090A);
     z-index: 20;
-    /* Overlay on top of image bottom */
     pointer-events: none;
 }
 
@@ -43,16 +34,13 @@
     gap: 28px;
     z-index: 10;
     margin-bottom: 78px;
-    /* Space between text/form and image */
 }
 
-/* Badge Styles */
 .badge {
     display: inline-flex;
     align-items: center;
     gap: 8px;
     background: #293C4E;
-    /* Low opacity white */
     border-radius: 9999px;
     padding: 4px 8px 4px 4px;
     text-decoration: none;
@@ -64,7 +52,6 @@
 
 .badge-new {
     background-color: #0C8C5E;
-    /* Teal/Green shade from image */
     color: #ffffff;
     font-size: 12px;
     font-weight: 500;
@@ -88,7 +75,6 @@
     padding: 2px;
 }
 
-/* Typography */
 .hero-title {
     font-size: 61.44px;
     line-height: 70.656px;
@@ -103,11 +89,9 @@
     font-size: 18px;
     line-height: 27px;
     color: lab(100 0 0);
-    /* Light gray */
     font-weight: 400;
 }
 
-/* Form / Input Styles */
 .hero-form {
     width: 100%;
     max-width: 390px;
@@ -165,15 +149,12 @@
     transform: scale(0.98);
 }
 
-/* Hero Image Section */
 .hero-image-container {
     width: 100%;
     max-width: 1200px;
-    /* Match nav width or slightly wider as per design */
     padding: 0 20px;
     z-index: 10;
     perspective: 1000px;
-    /* Prepare for any 3D transforms if needed */
     display: flex;
     justify-content: center;
 }
@@ -183,14 +164,10 @@
     height: auto;
     display: block;
     border-radius: 28px;
-    /* Smooth corners */
-    /* Optional: Add a subtle shadow if the SVG itself doesn't have one */
     box-shadow: 0 20px 50px -10px rgba(0, 0, 0, 0.5);
     border: 1px solid rgba(255, 255, 255, 0.1);
-    /* Subtle stroke around the image */
 }
 
-/* Responsive adjustments */
 @media (max-width: 768px) {
     .hero-title {
         font-size: 40px;
@@ -202,6 +179,5 @@
 
     .hero-section {
         padding-top: 100px;
-        /* Center content vertically better on mobile if image is pushed down */
     }
 }

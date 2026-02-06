@@ -1,16 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap');
 
 
-/* Customers/Case Studies Section */
 .customers-section {
     padding: 100px 0;
-    /* Full width for swiper, padding top/bottom */
     background-color: #08090A;
-    /* Deep dark background */
     display: flex;
     flex-direction: column;
     align-items: center;
-    /* overflow: hidden; Removed to ensure navigation buttons aren't clipped */
 }
 
 .customers-header {
@@ -50,32 +46,24 @@
     color: lab(100 0 0 / 0.7);
 }
 
-/* Swiper Container */
+
 .swiper-container {
     width: 100%;
     overflow-x: auto;
-    /* Enable horizontal scrolling */
     scroll-behavior: smooth;
     padding: 20px 0 40px 18%;
-    /* Top | Right | Bottom | Left - Add left space */
     display: flex;
     gap: 16px;
-    /* Increase gap slightly */
-    /* Hide scrollbar */
     scrollbar-width: none;
-    /* Firefox */
     -ms-overflow-style: none;
-    /* IE 10+ */
     cursor: grab;
 
-    /* Ensure padding-right is also respected for scrolling */
     padding-right: 5%;
     box-sizing: border-box;
 }
 
 .swiper-container::-webkit-scrollbar {
     display: none;
-    /* Chrome/Safari */
 }
 
 .swiper-container:active {
@@ -95,15 +83,12 @@
 .case-image-wrapper {
     width: 100%;
     height: 300px;
-    /* Approx height based on aspect ratio */
     border-radius: 16px;
     overflow: hidden;
     position: relative;
     background-color: #1f2937;
-    /* Placeholder bg */
 }
 
-/* Shadow Overlay */
 .case-image-wrapper::after {
     content: "";
     position: absolute;
@@ -136,7 +121,6 @@
     font-size: 15px;
     line-height: 1.5;
     color: #d1d5db;
-    /* Light gray text */
     display: -webkit-box;
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
@@ -169,17 +153,14 @@
     cursor: pointer;
 }
 
-/* Navigation Buttons */
 .swiper-navigation {
     display: flex;
     justify-content: center;
     gap: 16px;
     margin-top: 40px;
-    /* Increase margin to separate from cards */
     width: 100%;
     position: relative;
     z-index: 10;
-    /* Ensure above other elements */
 }
 
 .nav-btn {
@@ -187,7 +168,6 @@
     height: 26px;
     border-radius: 50%;
     background-color: #FFFFFF;
-    /* Reset to dark, or use user's preferred green if they really want it, but let's try standard high contrast first */
     border: 1px solid rgba(255, 255, 255, 0.1);
     color: #0A0B0C;
     display: flex;
@@ -196,7 +176,6 @@
     cursor: pointer;
     transition: all 0.2s ease;
 
-    /* Force visibility */
     position: relative;
     z-index: 9999;
 }
@@ -213,11 +192,11 @@
     width: 20px;
     height: 20px;
 }
+
 .nav-btn svg path {
     stroke-width: 3px;
 }
 
-/* Responsive */
 @media (max-width: 600px) {
     .case-study-card {
         min-width: 280px;

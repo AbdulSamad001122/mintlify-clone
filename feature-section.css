@@ -1,6 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap');
 
-/* Feature Section Styles */
 .feature-section {
     padding: 100px 20px;
     background-color: #08090A;
@@ -45,21 +44,17 @@
 .feature-card.is-full-width {
     grid-column: span 2;
     min-height: auto;
-    /* Allow height to fit content or be different */
     align-items: center;
-    /* Center content horizontally */
     text-align: center;
 }
 
 .feature-card {
-    /* Slightly lighter card bg */
     border: 1px solid rgba(255, 255, 255, 0.05);
     border-radius: 20px;
     padding: 40px;
     position: relative;
     overflow: hidden;
     min-height: 500px;
-    /* Ensure height for graphics */
     display: flex;
     flex-direction: column;
 }
@@ -69,13 +64,11 @@
     font-weight: 700;
     letter-spacing: 0.05em;
     color: #18E299;
-    /* Using the teal color from the badge mostly or green */
     text-transform: uppercase;
     margin-bottom: 16px;
     display: block;
 }
 
-/* Specific color adjustments based on image */
 .text-green {
     color: #18E299;
     font-family: "Geist Mono";
@@ -106,7 +99,6 @@
     max-width: 440px;
 }
 
-/* Graphics container */
 .feature-graphic {
     flex: 1;
     position: relative;
@@ -122,10 +114,8 @@
     height: auto;
     object-fit: contain;
     border-radius: 8px;
-    /* Optional rounded corners */
 }
 
-/* Tailwind utility mappings for the raw SVG code */
 .text-brand {
     color: #10b981;
 }
@@ -146,7 +136,6 @@
     background-color: #1f2937;
 }
 
-/* gray-800 */
 .text-text-invert {
     color: #ffffff;
 }
@@ -175,7 +164,6 @@
     box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
 }
 
-/* Responsive */
 @media (max-width: 900px) {
     .feature-grid {
         grid-template-columns: 1fr;

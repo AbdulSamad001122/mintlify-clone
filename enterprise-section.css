@@ -1,11 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap');
 
 
-/* Enterprise Section Styles */
 .enterprise-section {
     padding: 100px 20px;
     background-color: #151616;
-    /* Slightly different dark shade based on image or keep consistent */
     display: flex;
     justify-content: center;
 }
@@ -18,7 +16,6 @@
     gap: 80px;
 }
 
-/* Header Grid: Title Area + Button */
 .enterprise-header {
     display: flex;
     justify-content: space-between;
@@ -36,7 +33,6 @@
     font-weight: 500;
     letter-spacing: 0.6px;
     color: lab(79.9844 -59.6292 22.5096);
-    /* Green color */
     text-transform: uppercase;
     margin-bottom: 24px;
     display: block;
@@ -80,7 +76,6 @@
     opacity: 0.9;
 }
 
-/* Features Grid */
 .enterprise-features {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -96,10 +91,8 @@
 .ent-icon-wrapper {
     margin-bottom: 8px;
     color: #10b981;
-    /* Icon Theme Color */
 }
 
-/* Simple Icon styling - scaling SVG */
 .ent-icon-wrapper svg {
     width: 32px;
     height: 32px;
@@ -119,7 +112,6 @@
     font-weight: 400;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
     .enterprise-header {
         flex-direction: column;
